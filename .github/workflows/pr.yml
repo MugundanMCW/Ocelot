@@ -1,7 +1,10 @@
 # This workflow will build a .NET project
 # For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-net
 name: PR
-on: pull_request
+on:
+  pull_request:
+  push:
+    branches: [ windows-arm64-ci ]
 
 jobs:
   # build-success:
